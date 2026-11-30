@@ -31,17 +31,17 @@ export class ErrorBoundary extends Component<Props, State> {
   public render() {
     if (this.state.hasError) {
       return (
-        <div className="min-h-screen bg-slate-950 text-white flex flex-col items-center justify-center p-6 text-center">
-          <div className="max-w-md w-full bg-slate-900 border border-slate-800 rounded-3xl p-6 shadow-2xl space-y-4">
-            <h2 className="text-xl font-black text-[#f59532]">
-              Tour Jurídico Brasília
+        <div className="min-h-screen bg-[#0c1d16] text-white flex flex-col items-center justify-center p-6 text-center">
+          <div className="max-w-md w-full bg-[#112920] border border-[#244D3E] rounded-3xl p-6 shadow-2xl space-y-4">
+            <h2 className="font-display text-xl font-extrabold text-[#D4A52C]">
+              Jornada Jurídica Brasília
             </h2>
-            <p className="text-sm text-slate-300">
+            <p className="text-sm text-white/80">
               Ocorreu uma pequena instabilidade ao carregar a apresentação.
             </p>
             <button
               onClick={this.handleReload}
-              className="w-full bg-[#f59532] hover:bg-[#e28322] text-slate-950 font-bold py-2.5 px-4 rounded-xl transition-all cursor-pointer"
+              className="w-full bg-[#D4A52C] hover:bg-[#b88b1b] text-[#17382D] font-bold py-2.5 px-4 rounded-xl transition-all cursor-pointer"
             >
               Recarregar Apresentação
             </button>

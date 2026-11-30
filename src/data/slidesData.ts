@@ -3,12 +3,12 @@ import { SlideItem } from '../types';
 export const SLIDES_DATA: SlideItem[] = [
   {
     id: 1,
-    title: 'Tour Jurídico em Brasília',
+    title: 'Jornada Jurídica em Brasília',
     subtitle: 'Imersão acadêmica e institucional para estudantes de Direito.',
     badge: 'domingo a quarta-feira • 4 dias / 3 noites - 2027',
     category: 'Abertura',
     type: 'cover',
-    notes: 'Apresentar o Tour Jurídico em Brasília: domingo a quarta-feira (4 dias/3 noites - 2027) de imersão prática nos órgãos centrais da República para estudantes de Direito da Galileu.'
+    notes: 'Apresentar a Jornada Jurídica em Brasília: domingo a quarta-feira (4 dias/3 noites - 2027) de imersão prática nos órgãos centrais da República para estudantes de Direito da Galileu.'
   },
   {
     id: 2,

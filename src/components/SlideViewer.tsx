@@ -126,7 +126,7 @@ export const SlideViewer: React.FC<SlideViewerProps> = ({ slide, onCopyCode, isC
             <div className="flex items-center justify-between p-3 sm:p-4 bg-[#17382D] border-b border-white/10 text-white">
               <div className="flex items-center gap-2 sm:gap-3">
                 <span className="bg-[#D4A52C] text-[#17382D] font-extrabold text-[10px] sm:text-xs px-2.5 sm:px-3 py-1 rounded-full uppercase tracking-wider">
-                  Tour Jurídico
+                  Jornada Jurídica
                 </span>
                 <span className="text-xs sm:text-sm font-bold text-white truncate max-w-[200px] sm:max-w-none">
                   Brasília – DF | Registro Oficial em Vídeo
@@ -148,7 +148,7 @@ export const SlideViewer: React.FC<SlideViewerProps> = ({ slide, onCopyCode, isC
             <div className="relative aspect-video w-full bg-black flex items-center justify-center">
               <iframe
                 src="https://www.youtube-nocookie.com/embed/viJEoar_6hQ?autoplay=1&rel=0"
-                title="Tour Jurídico Brasília"
+                title="Jornada Jurídica Brasília"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 allowFullScreen
                 className="w-full h-full border-0"
@@ -207,7 +207,7 @@ function renderSlideContent(
                 alt="Jornada Jurídica Brasília"
                 referrerPolicy="no-referrer"
                 onError={onCoverArtError}
-                className="w-[92%] sm:w-[82%] md:w-[76%] h-[82%] sm:h-[88%] md:h-[92%] max-h-full object-contain scale-[1.55] sm:scale-[1.8] drop-shadow-[0_8px_20px_rgba(8,57,4,0.08)]"
+                className="w-[92%] sm:w-[82%] md:w-[76%] h-[82%] sm:h-[88%] md:h-[92%] max-h-full object-contain scale-[1.24] sm:scale-[1.8] drop-shadow-[0_8px_20px_rgba(8,57,4,0.08)]"
               />
             ) : (
               <div className="text-center space-y-2">
@@ -303,7 +303,7 @@ function renderSlideContent(
 
           <div className="flex justify-between items-center pt-2 border-t border-[#17382D]/10 text-[11px] sm:text-xs">
             <span className="text-[#17382D]/60 font-medium">Turma Acadêmica de Direito</span>
-            <span className="text-[#083904] font-bold">Tour Jurídico Brasília</span>
+            <span className="text-[#083904] font-bold">Jornada Jurídica Brasília</span>
           </div>
         </div>
       );
@@ -462,7 +462,7 @@ function renderSlideContent(
                 <div className="relative bg-black aspect-video rounded-xl sm:rounded-2xl overflow-hidden flex items-center justify-center text-white">
                   <iframe
                     src="https://www.youtube-nocookie.com/embed/viJEoar_6hQ?rel=0"
-                    title="Tour Jurídico Brasília"
+                    title="Jornada Jurídica Brasília"
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                     allowFullScreen
                     className="w-full h-full border-0 rounded-xl sm:rounded-2xl"
@@ -790,7 +790,7 @@ function renderSlideContent(
 
           <div className="flex items-center justify-between text-[11px] sm:text-xs text-[#17382D]/60 pt-2 border-t border-[#17382D]/10">
             <span>Relação Transparente de Serviços</span>
-            <span className="text-[#083904] font-bold">Tour Jurídico Brasília</span>
+            <span className="text-[#083904] font-bold">Jornada Jurídica Brasília</span>
           </div>
         </div>
       );
@@ -982,7 +982,7 @@ function renderSlideContent(
 
           <div className="flex items-center justify-between text-[10px] sm:text-[11px] text-[#17382D]/60 pt-2 border-t border-[#17382D]/10">
             <span>Tecnologia & Acompanhamento em Tempo Real</span>
-            <span className="text-[#083904] font-bold">Tour Jurídico Brasília • 2027</span>
+            <span className="text-[#083904] font-bold">Jornada Jurídica Brasília • 2027</span>
           </div>
         </div>
       );
@@ -1200,7 +1200,7 @@ function renderSlideContent(
 
           <div className="flex items-center justify-between text-[10px] sm:text-xs text-[#17382D]/60 pt-1.5 border-t border-[#17382D]/10">
             <span>Viagem Acadêmica Oficial de Direito</span>
-            <span className="text-[#083904] font-bold">Tour Jurídico Brasília</span>
+            <span className="text-[#083904] font-bold">Jornada Jurídica Brasília</span>
           </div>
         </div>
       );
@@ -1259,7 +1259,7 @@ function renderSlideContent(
 
           <div className="flex items-center justify-between text-[10px] sm:text-[11px] text-[#17382D]/60 pt-2 border-t border-[#17382D]/10">
             <span>Procedimentos em conformidade com a LGPD</span>
-            <span className="text-[#083904] font-bold">Tour Jurídico Brasília</span>
+            <span className="text-[#083904] font-bold">Jornada Jurídica Brasília</span>
           </div>
         </div>
       );

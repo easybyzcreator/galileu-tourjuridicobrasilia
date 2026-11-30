@@ -15,7 +15,7 @@ export const EasyByzCreatorLogo = ({ className = "h-8" }: { className?: string }
       src="https://i.ibb.co/TqMvVmyt/logo-easybyzcreator.png"
       alt="EasyByzCreator"
       referrerPolicy="no-referrer"
-      className={`${className} object-contain transition-opacity group-hover:opacity-90 drop-shadow-sm`}
+      className={`${className} object-contain brightness-0 invert opacity-60 transition-opacity group-hover:opacity-90`}
     />
   </a>
 );

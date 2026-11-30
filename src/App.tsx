@@ -214,7 +214,7 @@ export default function App() {
       <header className="px-3 sm:px-4 py-2 bg-[#112920]/95 backdrop-blur-md border-b border-[#244D3E] flex items-center justify-between z-20 print:hidden">
         <div className="flex items-center">
           <span className="font-display text-xs sm:text-sm font-extrabold tracking-wide text-white">
-            Galileu — Tour Jurídico BSB
+            Galileu — Jornada Jurídica BSB
           </span>
         </div>
 

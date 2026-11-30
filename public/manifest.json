@@ -1,29 +1,29 @@
 {
   "id": "/",
-  "name": "Galileu - Tour Jurídico BSB",
+  "name": "Galileu - Jornada Jurídica BSB",
   "short_name": "Galileu BSB",
-  "description": "Apresentação e guia interativo do Tour Jurídico em Brasília (DF) para estudantes de Direito.",
+  "description": "Apresentação e guia interativo da Jornada Jurídica em Brasília (DF) para estudantes de Direito.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#020617",
+  "background_color": "#0c1d16",
   "theme_color": "#083904",
   "orientation": "any",
   "icons": [
     {
-      "src": "https://i.ibb.co/35r0pnwm/PWA-BSB.png",
+      "src": "https://raw.githubusercontent.com/easybyzcreator/imagens/8a7890242a8d8be320ebb181a2cdbdc53086b479/pwa%20-%20jornada%20juridica%20-%20apresentacao.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "https://i.ibb.co/35r0pnwm/PWA-BSB.png",
+      "src": "https://raw.githubusercontent.com/easybyzcreator/imagens/8a7890242a8d8be320ebb181a2cdbdc53086b479/pwa%20-%20jornada%20juridica%20-%20apresentacao.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "https://i.ibb.co/35r0pnwm/PWA-BSB.png",
+      "src": "https://raw.githubusercontent.com/easybyzcreator/imagens/8a7890242a8d8be320ebb181a2cdbdc53086b479/pwa%20-%20jornada%20juridica%20-%20apresentacao.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
