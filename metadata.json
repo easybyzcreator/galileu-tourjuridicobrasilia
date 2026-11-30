@@ -1,0 +1,8 @@
+{
+  "name": "Remix Jornada Jurídica BSB - GALILEU",
+  "description": "Apresentação e guia interativo do Tour Jurídico em Brasília (DF) para estudantes de Direito.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

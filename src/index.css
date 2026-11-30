@@ -1,0 +1,37 @@
+@import "tailwindcss";
+@import "@fontsource/aileron/400.css";
+@import "@fontsource/aileron/600.css";
+@import "@fontsource/aileron/700.css";
+@import "@fontsource/aileron/800.css";
+@import "@fontsource/montserrat/300.css";
+@import "@fontsource/montserrat/400.css";
+@import "@fontsource/montserrat/500.css";
+@import "@fontsource/montserrat/600.css";
+@import "@fontsource/montserrat/700.css";
+@import "@fontsource/montserrat/800.css";
+
+@theme {
+  --font-sans: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Aileron", "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --color-verde-pati: #083904;
+  --color-laranja-ul: #D4A52C;
+  --color-branco-paz: #FFFFFF;
+  --color-verde-profundo: #17382D;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+@media print {
+  .page-break-after {
+    page-break-after: always;
+    break-after: page;
+  }
+}
