@@ -611,7 +611,6 @@ function renderSlideContent(
                 {slide.title}
               </h2>
             </div>
-            <span className="text-xs font-bold text-[#17382D]/55">Jornada Jurídica</span>
           </div>
 
           {/* Body Columns */}
