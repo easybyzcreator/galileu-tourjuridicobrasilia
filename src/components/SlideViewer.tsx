@@ -491,9 +491,9 @@ function renderSlideContent(
                 <span>Expandir Vídeo em Tela Cheia</span>
               </button>
 
-              <div className="bg-white/90 p-3 rounded-xl border border-[#17382D]/15 text-[#17382D]/85">
-                <p className="text-[10px] sm:text-[11px] leading-snug">
-                  <strong>Vídeo Oficial da Viagem:</strong> Reprodução integrada diretamente no slide, com controles de reprodução, som e tela cheia.
+              <div className="bg-white/90 p-3 rounded-xl border border-[#17382D]/15 text-[#17382D]">
+                <p className="text-xs sm:text-sm font-bold leading-snug text-center">
+                  Vídeo Oficial da Viagem
                 </p>
               </div>
             </div>
@@ -944,7 +944,7 @@ function renderSlideContent(
               {/* Action Link Button */}
               <div className="pt-1">
                 <a
-                  href="https://guiadebolso-estaciodesa-bsb.vercel.app/"
+                  href="https://appjornadajuridicabsbsimulacao.vercel.app/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full bg-[#083904] hover:bg-[#17382D] text-[#D4A52C] hover:text-white font-extrabold py-2.5 sm:py-3 px-4 rounded-xl sm:rounded-2xl flex items-center justify-center gap-2 text-xs sm:text-sm shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5 cursor-pointer border border-[#D4A52C]/40"
@@ -1089,10 +1089,10 @@ function renderSlideContent(
                 <span className="font-display text-2xl sm:text-3xl font-extrabold text-[#D4A52C] block mt-1 tabular-nums">R$ 150,00</span>
               </div>
 
-              {/* Card 2: Valor Individual */}
+              {/* Card 2: Valor Individual - Quarto Quádruplo */}
               <div className="bg-[#D4A52C] text-[#17382D] p-4 sm:p-5 rounded-2xl sm:rounded-3xl shadow-md border-2 border-[#b88b1b]">
-                <span className="text-xs uppercase font-extrabold tracking-wider text-[#17382D] block mb-1">VALOR INDIVIDUAL</span>
-                <span className="font-display text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#17382D] block tracking-tight tabular-nums">12x R$ 270,00</span>
+                <span className="text-xs uppercase font-extrabold tracking-wider text-[#17382D] block mb-1">VALOR INDIVIDUAL - QUARTO QUÁDRUPLO</span>
+                <span className="font-display text-xl sm:text-2xl lg:text-[28px] font-extrabold text-[#17382D] block tracking-tight tabular-nums">R$3.597 / 12 = R$299,75</span>
                 <div className="mt-2.5 space-y-1 text-xs sm:text-sm font-semibold text-[#17382D] border-t border-[#17382D]/20 pt-2 leading-snug">
                   <div className="font-bold flex items-center gap-1.5 text-[#17382D]">
                     <Plane className="w-4 h-4 shrink-0" />
@@ -1167,33 +1167,26 @@ function renderSlideContent(
               </div>
             </div>
 
-            {/* Right Card - Link direto Asaas */}
-            <div className="col-span-1 md:col-span-5 flex flex-col justify-between bg-[#D4A52C]/12 p-3.5 sm:p-5 rounded-2xl sm:rounded-3xl border-2 border-[#D4A52C]/65 shadow-md text-center">
-              <div className="space-y-1 sm:space-y-1.5">
+            {/* Right Card - Somente 30 Vagas */}
+            <div className="col-span-1 md:col-span-5 flex flex-col justify-center gap-3 sm:gap-4 bg-[#D4A52C]/12 p-4 sm:p-5 rounded-2xl sm:rounded-3xl border-2 border-[#D4A52C]/65 shadow-md text-center">
+              <div className="space-y-1.5 sm:space-y-2">
                 <div className="inline-flex items-center justify-center gap-1.5 sm:gap-2 bg-[#D4A52C] text-[#17382D] px-3 sm:px-5 py-1.5 sm:py-2 rounded-xl sm:rounded-2xl font-extrabold text-xs sm:text-sm md:text-base shadow-md uppercase tracking-wider w-full">
                   <Flame className="w-4 h-4 sm:w-5 sm:h-5 text-[#17382D] fill-[#17382D]" />
-                  <span>SOMENTE 40 VAGAS!</span>
+                  <span>SOMENTE 30 VAGAS!</span>
                 </div>
-                <p className="text-[11px] sm:text-xs text-[#17382D] font-medium pt-0.5">
+                <p className="text-[11px] sm:text-xs text-[#17382D] font-medium pt-0.5 leading-relaxed">
                   Garanta a sua vaga na Viagem Acadêmica Oficial a Brasília antes do encerramento das inscrições.
                 </p>
               </div>
 
-              <div className="my-2 sm:my-2.5">
-                <a
-                  href="https://www.asaas.com/000/c/rtfo2zt01zogmwze"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="w-full bg-[#083904] hover:bg-[#17382D] text-[#D4A52C] hover:text-white font-extrabold py-3 sm:py-3.5 px-3 sm:px-4 rounded-xl sm:rounded-2xl flex items-center justify-center gap-2 text-xs sm:text-sm shadow-md hover:shadow-lg border border-[#D4A52C]/40 transition-all transform hover:-translate-y-0.5 cursor-pointer"
-                  title="Acessar link para pagamento e reserva da vaga no Asaas"
+              <div>
+                <button
+                  type="button"
+                  className="w-full bg-[#083904] text-[#D4A52C] font-extrabold py-3 sm:py-3.5 px-3 sm:px-4 rounded-xl sm:rounded-2xl flex items-center justify-center gap-2 text-xs sm:text-sm shadow-md border border-[#D4A52C]/40 cursor-default"
                 >
                   <span className="text-center leading-snug">Link para pagamento e reserva da vaga</span>
                   <ExternalLink className="w-4 h-4 shrink-0 text-[#D4A52C]" />
-                </a>
-              </div>
-
-              <div className="text-[10px] sm:text-[11px] font-semibold text-[#083904] bg-white/95 p-1.5 sm:p-2 rounded-lg sm:rounded-xl border border-[#D4A52C]/40">
-                Pagamento Direto e Seguro via Asaas
+                </button>
               </div>
             </div>
           </div>

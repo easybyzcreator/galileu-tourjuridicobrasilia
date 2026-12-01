@@ -146,15 +146,15 @@ export const SLIDES_DATA: SlideItem[] = [
       'Guia local com Cadastur',
       'Transporte em Brasília, em ônibus rodoviário',
       'Água mineral no ônibus',
-      'Seguro-viagem',
-      'Story-maker'
+      'Seguro viagem',
+      'Story maker',
+      'Traslado Botucatu x Viracopos x Botucatu (ida e volta)'
     ],
     options: [
-      'Traslado entre as cidades de origem e o aeroporto, na ida e na volta',
       'Jantares: domingo, segunda, terça e quarta',
       'Despesas pessoais'
     ],
-    notes: 'Explicar com clareza o pacote completo (aéreo, hotel, cafés da manhã segunda, terça e quarta, almoços segunda, terça e quarta, transporte executivo, seguro e guias cadastrados).'
+    notes: 'Explicar com clareza o pacote completo (aéreo, hotel, cafés da manhã segunda, terça e quarta, almoços segunda, terça e quarta, transporte executivo, traslado Botucatu x Viracopos x Botucatu, seguro viagem, story maker e guias cadastrados).'
   },
   {
     id: 12,
@@ -194,7 +194,7 @@ export const SLIDES_DATA: SlideItem[] = [
     title: 'INVESTIMENTO e condições de adesão',
     category: 'Investimento',
     type: 'investment',
-    notes: 'Período da viagem: domingo a quarta-feira (4 dias / 3 noites - 2027). Taxa de inscrição R$ 150 à vista no Pix. Valor individual: 12x R$ 270,00.'
+    notes: 'Período da viagem: domingo a quarta-feira (4 dias / 3 noites - 2027). Taxa de inscrição R$ 150 à vista no Pix. Valor individual - quarto quádruplo: R$3.597 / 12 = R$299,75.'
   },
   {
     id: 16,
