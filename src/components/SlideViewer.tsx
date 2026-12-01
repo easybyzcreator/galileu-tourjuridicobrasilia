@@ -14,7 +14,6 @@ import {
   Maximize2,
   X,
   AlertTriangle,
-  Flame,
   MessageCircle,
   Smartphone,
   Luggage,
@@ -301,8 +300,8 @@ function renderSlideContent(
             </div>
           </div>
 
-          <div className="flex justify-between items-center pt-2 border-t border-[#17382D]/10 text-[11px] sm:text-xs">
-            <span className="text-[#17382D]/60 font-medium">Turma Acadêmica de Direito</span>
+          <div className="flex items-center justify-between pt-2 border-t border-[#17382D]/10 text-[11px] sm:text-xs text-[#17382D]/60">
+            <span>Viagem pedagógica e acadêmica</span>
             <span className="text-[#083904] font-bold">Jornada Jurídica Brasília</span>
           </div>
         </div>
@@ -444,9 +443,9 @@ function renderSlideContent(
             })}
           </div>
 
-          <div className="flex items-center justify-between pt-2 text-[11px] sm:text-xs text-[#17382D]/65 border-t border-[#17382D]/15">
-            <span>Viagem Pedagógica e Acadêmica - Imersão Prática</span>
-            <span className="text-[#083904] font-bold">Brasília – DF</span>
+          <div className="flex items-center justify-between pt-2 text-[11px] sm:text-xs text-[#17382D]/60 border-t border-[#17382D]/10">
+            <span>Viagem pedagógica e acadêmica</span>
+            <span className="text-[#083904] font-bold">Jornada Jurídica Brasília</span>
           </div>
         </div>
       );
@@ -455,7 +454,7 @@ function renderSlideContent(
     case 'video_memory':
       return (
         <div className="relative z-10 w-full h-full bg-transparent p-4 sm:p-6 md:p-8 flex flex-col justify-between overflow-y-auto md:overflow-hidden">
-          <div className="grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-6 items-center h-full my-auto">
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-6 items-center flex-1 my-auto">
             {/* Real Interactive YouTube Video Player */}
             <div className="col-span-1 md:col-span-8 flex flex-col justify-center">
               <div className="w-full bg-[#17382D] p-2 sm:p-2.5 md:p-3 rounded-2xl sm:rounded-3xl shadow-2xl border-2 sm:border-3 border-[#083904] relative overflow-hidden transition-all duration-300 hover:border-[#D4A52C]">
@@ -497,6 +496,11 @@ function renderSlideContent(
                 </p>
               </div>
             </div>
+          </div>
+
+          <div className="flex items-center justify-between text-[11px] sm:text-xs text-[#17382D]/60 pt-2 border-t border-[#17382D]/10">
+            <span>Viagem pedagógica e acadêmica</span>
+            <span className="text-[#083904] font-bold">Jornada Jurídica Brasília</span>
           </div>
         </div>
       );
@@ -586,9 +590,9 @@ function renderSlideContent(
             </div>
           </div>
 
-          <div className="flex items-center justify-between text-[11px] sm:text-xs text-[#17382D]/60 pt-2 border-t border-[#17382D]/15">
-            <span>Roteiro Pedagógico Exclusivo de Direito</span>
-            <span className="text-[#083904] font-bold">Brasília – DF</span>
+          <div className="flex items-center justify-between text-[11px] sm:text-xs text-[#17382D]/60 pt-2 border-t border-[#17382D]/10">
+            <span>Viagem pedagógica e acadêmica</span>
+            <span className="text-[#083904] font-bold">Jornada Jurídica Brasília</span>
           </div>
         </div>
       );
@@ -639,8 +643,8 @@ function renderSlideContent(
           </div>
 
           <div className="flex items-center justify-between text-[11px] sm:text-xs text-[#17382D]/60 pt-2 border-t border-[#17382D]/10">
-            <span>Roteiro Pedagógico Exclusivo de Direito</span>
-            <span className="text-[#083904] font-bold">Brasília – DF</span>
+            <span>Viagem pedagógica e acadêmica</span>
+            <span className="text-[#083904] font-bold">Jornada Jurídica Brasília</span>
           </div>
         </div>
       );
@@ -730,11 +734,6 @@ function renderSlideContent(
               </div>
             </div>
           </div>
-
-          <div className="flex items-center justify-between text-[11px] sm:text-xs text-[#17382D]/60 pt-2 border-t border-[#17382D]/10">
-            <span>Roteiro Pedagógico Exclusivo de Direito</span>
-            <span className="text-[#083904] font-bold">Brasília – DF</span>
-          </div>
         </div>
       );
 
@@ -789,7 +788,7 @@ function renderSlideContent(
           </div>
 
           <div className="flex items-center justify-between text-[11px] sm:text-xs text-[#17382D]/60 pt-2 border-t border-[#17382D]/10">
-            <span>Relação Transparente de Serviços</span>
+            <span>Viagem pedagógica e acadêmica</span>
             <span className="text-[#083904] font-bold">Jornada Jurídica Brasília</span>
           </div>
         </div>
@@ -965,7 +964,7 @@ function renderSlideContent(
 
                 <div className="relative w-full aspect-[9/18.5] rounded-[24px] sm:rounded-[30px] overflow-hidden bg-black border border-white/10">
                   <img 
-                    src="https://i.ibb.co/BHBZTzG8/Whats-App-Image-2026-09-02-at-11-01-24-AM.jpg" 
+                    src="https://raw.githubusercontent.com/easybyzcreator/imagens/0bba0c49c952647f91a37773869d51f1a2939b3c/app%20jornada%20juridica%20alunos.jpeg" 
                     alt="Modelo do App Guia de Bolso" 
                     referrerPolicy="no-referrer"
                     className="w-full h-full object-cover object-top"
@@ -978,11 +977,6 @@ function renderSlideContent(
                 Instalação fácil e rápida, no seu celular - PWA
               </span>
             </div>
-          </div>
-
-          <div className="flex items-center justify-between text-[10px] sm:text-[11px] text-[#17382D]/60 pt-2 border-t border-[#17382D]/10">
-            <span>Tecnologia & Acompanhamento em Tempo Real</span>
-            <span className="text-[#083904] font-bold">Jornada Jurídica Brasília • 2027</span>
           </div>
         </div>
       );
@@ -1103,9 +1097,9 @@ function renderSlideContent(
             </div>
           </div>
 
-          <div className="flex items-center justify-between text-[10px] sm:text-xs text-[#17382D]/60 pt-1.5 border-t border-[#17382D]/10">
-            <span>Adesão oficial da turma acadêmica Galileu</span>
-            <span>Vagas restritas por ordem de confirmação</span>
+          <div className="flex items-center justify-between text-[11px] sm:text-xs text-[#17382D]/60 pt-1.5 border-t border-[#17382D]/10">
+            <span>Viagem pedagógica e acadêmica</span>
+            <span className="text-[#083904] font-bold">Jornada Jurídica Brasília</span>
           </div>
         </div>
       );
@@ -1167,12 +1161,11 @@ function renderSlideContent(
               </div>
             </div>
 
-            {/* Right Card - Somente 30 Vagas */}
+            {/* Right Card - Somente 40 Vagas */}
             <div className="col-span-1 md:col-span-5 flex flex-col justify-center gap-3 sm:gap-4 bg-[#D4A52C]/12 p-4 sm:p-5 rounded-2xl sm:rounded-3xl border-2 border-[#D4A52C]/65 shadow-md text-center">
               <div className="space-y-1.5 sm:space-y-2">
-                <div className="inline-flex items-center justify-center gap-1.5 sm:gap-2 bg-[#D4A52C] text-[#17382D] px-3 sm:px-5 py-1.5 sm:py-2 rounded-xl sm:rounded-2xl font-extrabold text-xs sm:text-sm md:text-base shadow-md uppercase tracking-wider w-full">
-                  <Flame className="w-4 h-4 sm:w-5 sm:h-5 text-[#17382D] fill-[#17382D]" />
-                  <span>SOMENTE 30 VAGAS!</span>
+                <div className="inline-flex items-center justify-center bg-[#D4A52C] text-[#17382D] px-3 sm:px-5 py-1.5 sm:py-2 rounded-xl sm:rounded-2xl font-extrabold text-xs sm:text-sm md:text-base shadow-md uppercase tracking-wider w-full">
+                  <span>SOMENTE 40 VAGAS</span>
                 </div>
                 <p className="text-[11px] sm:text-xs text-[#17382D] font-medium pt-0.5 leading-relaxed">
                   Garanta a sua vaga na Viagem Acadêmica Oficial a Brasília antes do encerramento das inscrições.
@@ -1191,8 +1184,8 @@ function renderSlideContent(
             </div>
           </div>
 
-          <div className="flex items-center justify-between text-[10px] sm:text-xs text-[#17382D]/60 pt-1.5 border-t border-[#17382D]/10">
-            <span>Viagem Acadêmica Oficial de Direito</span>
+          <div className="flex items-center justify-between text-[11px] sm:text-xs text-[#17382D]/60 pt-1.5 border-t border-[#17382D]/10">
+            <span>Viagem pedagógica e acadêmica</span>
             <span className="text-[#083904] font-bold">Jornada Jurídica Brasília</span>
           </div>
         </div>
@@ -1250,8 +1243,8 @@ function renderSlideContent(
             </div>
           </div>
 
-          <div className="flex items-center justify-between text-[10px] sm:text-[11px] text-[#17382D]/60 pt-2 border-t border-[#17382D]/10">
-            <span>Procedimentos em conformidade com a LGPD</span>
+          <div className="flex items-center justify-between text-[11px] sm:text-xs text-[#17382D]/60 pt-2 border-t border-[#17382D]/10">
+            <span>Viagem pedagógica e acadêmica</span>
             <span className="text-[#083904] font-bold">Jornada Jurídica Brasília</span>
           </div>
         </div>
@@ -1343,11 +1336,6 @@ function renderSlideContent(
                 </div>
               </a>
             </div>
-          </div>
-
-          <div className="flex items-center justify-between text-[10px] sm:text-[11px] text-[#17382D]/60 pt-2 border-t border-[#17382D]/10">
-            <span>Apresentação Oficial para Reunião</span>
-            <span className="text-[#083904] font-bold">Jornada Jurídica - 2027</span>
           </div>
         </div>
       );
