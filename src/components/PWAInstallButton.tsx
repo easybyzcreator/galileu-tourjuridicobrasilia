@@ -24,7 +24,7 @@ export const PWAInstallButton: React.FC = () => {
       <button
         onClick={install}
         className="flex items-center gap-1.5 rounded-full bg-[#D4A52C] hover:bg-[#b88b1b] px-3 py-1 text-xs font-bold text-[#17382D] shadow-md transition-all cursor-pointer transform hover:scale-105 active:scale-95"
-        title="Instalar Jornada Jurídica BSB como aplicativo"
+        title="Instalar Galileu - Jornada Jurídica 2027 como aplicativo"
       >
         <Download className="w-3.5 h-3.5" />
         <span>Instalar App</span>
@@ -57,12 +57,12 @@ export const PWAInstallButton: React.FC = () => {
               <div className="flex items-center gap-3 mb-4">
                 <img 
                   src={PWA_ICON_URL}
-                  alt="Jornada Jurídica BSB"
+                  alt="Galileu - Jornada Jurídica 2027"
                   referrerPolicy="no-referrer"
                   className="w-12 h-12 rounded-2xl border border-[#D4A52C]/40 shadow-sm object-cover"
                 />
                 <div>
-                  <h3 className="font-display text-base font-extrabold text-white">Jornada Jurídica BSB</h3>
+                  <h3 className="font-display text-base font-extrabold text-white">Galileu - Jornada Jurídica 2027</h3>
                   <p className="text-xs text-white/65">Instalação no iPhone / iPad</p>
                 </div>
               </div>
@@ -96,7 +96,7 @@ export const PWAInstallButton: React.FC = () => {
       <button
         onClick={() => setShowGeneralGuide(true)}
         className="hidden sm:flex items-center gap-1.5 rounded-full bg-[#17382D] hover:bg-[#083904] border border-[#244D3E] px-3 py-1 text-xs font-bold text-white/80 hover:text-white transition-colors cursor-pointer"
-        title="Instalar Jornada Jurídica BSB"
+        title="Instalar Galileu - Jornada Jurídica 2027"
       >
         <Download className="w-3.5 h-3.5 text-[#D4A52C]" />
         <span>Instalar App</span>
@@ -115,19 +115,19 @@ export const PWAInstallButton: React.FC = () => {
             <div className="flex items-center gap-3 mb-4">
               <img 
                 src={PWA_ICON_URL}
-                alt="Jornada Jurídica BSB"
+                alt="Galileu - Jornada Jurídica 2027"
                 referrerPolicy="no-referrer"
                 className="w-12 h-12 rounded-2xl border border-[#D4A52C]/40 shadow-sm object-cover"
               />
               <div>
-                <h3 className="font-display text-base font-extrabold text-white">Jornada Jurídica BSB</h3>
+                <h3 className="font-display text-base font-extrabold text-white">Galileu - Jornada Jurídica 2027</h3>
                 <p className="text-xs text-white/65">Instalar Aplicativo</p>
               </div>
             </div>
 
             <div className="space-y-3 text-xs text-white/85 bg-[#0c1d16] p-4 rounded-2xl border border-[#244D3E]">
               <p>
-                Para instalar o app <strong>Jornada Jurídica BSB</strong>:
+                Para instalar o app <strong>Galileu - Jornada Jurídica 2027</strong>:
               </p>
               <ul className="list-disc pl-4 space-y-1 text-white/70">
                 <li>No Chrome ou Edge, clique no ícone de instalar na barra de endereços (ao lado da estrela de favoritos).</li>
