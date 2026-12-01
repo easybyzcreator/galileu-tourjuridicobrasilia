@@ -1092,7 +1092,7 @@ function renderSlideContent(
               {/* Card 2: Valor Individual - Quarto Quádruplo */}
               <div className="bg-[#D4A52C] text-[#17382D] p-4 sm:p-5 rounded-2xl sm:rounded-3xl shadow-md border-2 border-[#b88b1b]">
                 <span className="text-xs uppercase font-extrabold tracking-wider text-[#17382D] block mb-1">VALOR INDIVIDUAL - QUARTO QUÁDRUPLO</span>
-                <span className="font-display text-xl sm:text-2xl lg:text-[28px] font-extrabold text-[#17382D] block tracking-tight tabular-nums">R$3.597 / 12 = R$299,75</span>
+                <span className="font-display text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#17382D] block tracking-tight tabular-nums">12 x 299,75</span>
                 <div className="mt-2.5 space-y-1 text-xs sm:text-sm font-semibold text-[#17382D] border-t border-[#17382D]/20 pt-2 leading-snug">
                   <div className="font-bold flex items-center gap-1.5 text-[#17382D]">
                     <Plane className="w-4 h-4 shrink-0" />

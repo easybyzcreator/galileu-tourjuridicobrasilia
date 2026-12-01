@@ -194,7 +194,7 @@ export const SLIDES_DATA: SlideItem[] = [
     title: 'INVESTIMENTO e condições de adesão',
     category: 'Investimento',
     type: 'investment',
-    notes: 'Período da viagem: domingo a quarta-feira (4 dias / 3 noites - 2027). Taxa de inscrição R$ 150 à vista no Pix. Valor individual - quarto quádruplo: R$3.597 / 12 = R$299,75.'
+    notes: 'Período da viagem: domingo a quarta-feira (4 dias / 3 noites - 2027). Taxa de inscrição R$ 150 à vista no Pix. Valor individual - quarto quádruplo: 12 x 299,75.'
   },
   {
     id: 16,
